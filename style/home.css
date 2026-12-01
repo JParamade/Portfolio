@@ -645,7 +645,7 @@
 .timeline-content p b { color: var(--text-main); font-weight: 600; }
 
 /* ==========================================================================
-   10. LICENSES & CERTIFICATIONS GRID
+   10. LICENSES & CERTIFICATIONS / ACADEMIC GRID
    ========================================================================== */
 .certifications-grid {
     display: grid;
@@ -666,10 +666,14 @@
     transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
 }
 
-.cert-card:hover {
+.cert-card:not(.no-link):hover {
     transform: translateY(-4px);
     border-color: var(--border-hover);
     background: var(--surface-2);
+}
+
+.cert-card.no-link {
+    cursor: default;
 }
 
 .cert-logo-wrapper {
@@ -757,7 +761,7 @@
     transition: color 0.2s ease;
 }
 
-.cert-card:hover .cert-link {
+.cert-card:not(.no-link):hover .cert-link {
     color: var(--accent-color);
 }
 
