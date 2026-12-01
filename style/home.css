@@ -563,7 +563,7 @@
 }
 
 /* ==========================================================================
-   9. EXPERIENCE TIMELINE
+   9. EXPERIENCE & EDUCATION TIMELINE
    ========================================================================== */
 .timeline {
     position: relative;
@@ -645,7 +645,7 @@
 .timeline-content p b { color: var(--text-main); font-weight: 600; }
 
 /* ==========================================================================
-   10. LICENSES & CERTIFICATIONS / ACADEMIC GRID
+   10. LICENSES & CERTIFICATIONS GRID
    ========================================================================== */
 .certifications-grid {
     display: grid;
@@ -666,14 +666,10 @@
     transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
 }
 
-.cert-card:not(.no-link):hover {
+.cert-card:hover {
     transform: translateY(-4px);
     border-color: var(--border-hover);
     background: var(--surface-2);
-}
-
-.cert-card.no-link {
-    cursor: default;
 }
 
 .cert-logo-wrapper {
@@ -761,12 +757,12 @@
     transition: color 0.2s ease;
 }
 
-.cert-card:not(.no-link):hover .cert-link {
+.cert-card:hover .cert-link {
     color: var(--accent-color);
 }
 
 /* ==========================================================================
-   11. SHARED TAG SYSTEM (Projects & Experience)
+   11. SHARED TAG SYSTEM (Projects, Experience & Education)
    ========================================================================== */
 .tag-container {
     display: flex;
